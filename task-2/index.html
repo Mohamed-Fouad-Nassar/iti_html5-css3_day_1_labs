@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./master.css" />
+    <title>Task 2 - Video Player</title>
+  </head>
+  <body>
+    <a class="back-btn" href="../index.html">
+      <i class="fa-solid fa-arrow-left"></i>
+      back
+    </a>
+
+    <section class="container">
+      <video id="video" pictureInPictureEnabled="true"></video>
+
+      <div class="player">
+        <h2 id="video-title"></h2>
+
+        <input type="range" id="duration" min="0" step="1" value="0" />
+
+        <div class="controls__timers">
+          <span id="cur-duration">00:00:00</span>
+          <span id="max-duration">00:00:00</span>
+          <div class="clear-fix"></div>
+        </div>
+
+        <div class="controls">
+          <section>
+            <div class="btns">
+              <button id="prev">
+                <i class="fa-solid fa-backward-step"></i>
+              </button>
+              <button class="btn-primary" id="play-pause">
+                <i class="fa-solid fa-play"></i>
+              </button>
+              <button id="stop">
+                <i class="fa-solid fa-stop"></i>
+              </button>
+              <button id="next">
+                <i class="fa-solid fa-forward-step"></i>
+              </button>
+              <button id="pip">
+                <i class="fa-solid fa-images"></i>
+              </button>
+            </div>
+
+            <div class="volume-controls">
+              <button id="mute-unmute">
+                <i class="fa-solid fa-volume-high"></i>
+              </button>
+              <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.1"
+                value="0.5"
+              />
+              <div class="clear-fix"></div>
+            </div>
+
+            <div class="clear-fix"></div>
+          </section>
+
+          <section>
+            <div class="playbacks">
+              <label for="playbacks">Playback speed</label>
+              <select id="playbacks">
+                <!-- <option value="0.5">0.5</option> -->
+                <option value="1" selected>1</option>
+                <option value="1.5">1.5</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div class="subtitles">
+              <label for="subtitles"> Subtitles</label>
+              <select id="subtitles">
+                <option value="" selected>Off</option>
+              </select>
+            </div>
+
+            <div class="clear-fix"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <script src="./main.js" type="module"></script>
+  </body>
+</html>

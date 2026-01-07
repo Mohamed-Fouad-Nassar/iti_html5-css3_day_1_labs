@@ -1,0 +1,95 @@
+@import url("../global.css");
+
+video {
+  max-width: calc(100% - 40px);
+  border-radius: 15px;
+}
+
+.container {
+  width: 100%;
+  margin: 0 20px;
+  max-width: 800px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  .player {
+    width: 80%;
+    margin: 30px auto;
+    padding: 50px;
+    background-color: #ffffff54;
+    box-shadow: 2px 2px 8px -7px #0f0f0f;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+
+    h2 {
+      margin: 0 0 10px;
+    }
+
+    .controls__timers {
+      margin: 5px 0 0;
+      color: #666;
+
+      span {
+        &:first-of-type {
+          float: left;
+        }
+
+        &:last-of-type {
+          float: right;
+        }
+      }
+    }
+
+    .controls {
+      .btns {
+        float: left;
+      }
+
+      .volume-controls {
+        float: right;
+        margin: 15px;
+
+        button {
+          float: left;
+          margin-left: 0;
+          margin-right: 0;
+          color: #4ca2cd;
+          font-size: 1.4rem;
+        }
+
+        input {
+          float: right;
+          width: calc(100% - 60px);
+          margin: 25px 0;
+        }
+      }
+
+      .playbacks,
+      .subtitles {
+        margin-top: 20px;
+
+        label {
+          font-weight: 600;
+        }
+
+        select {
+          margin: 0 0 7px 10px;
+          padding: 7px 15px;
+          background-color: transparent;
+          border: 1px solid #fff;
+          border-radius: 5px;
+        }
+      }
+
+      .playbacks {
+        float: left;
+      }
+
+      .subtitles {
+        float: right;
+      }
+    }
+  }
+}

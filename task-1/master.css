@@ -1,0 +1,51 @@
+@import url("../global.css");
+
+.player {
+  padding: 50px;
+  width: 400px;
+  background-color: #ffffff54;
+  box-shadow: 2px 2px 8px -7px #0f0f0f;
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  backdrop-filter: blur(10px);
+
+  h2 {
+    margin-bottom: 30px;
+  }
+
+  .controls__timers {
+    margin: 20px 0 15px;
+    color: #666;
+
+    span {
+      &:first-of-type {
+        float: left;
+      }
+
+      &:last-of-type {
+        float: right;
+      }
+    }
+  }
+
+  .volume-controls {
+    margin-top: 30px;
+
+    button {
+      float: left;
+      margin-left: 0;
+      margin-right: 0;
+      color: #4ca2cd;
+      font-size: 1.4rem;
+    }
+
+    input {
+      float: right;
+      width: calc(100% - 60px);
+      margin: 25px 0;
+    }
+  }
+}
